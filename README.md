@@ -25,15 +25,6 @@ AI Model: Google Generative AI (Gemini)
 
 Environment Management: dotenv
 
-📂 Project Structure
-.
-├── index.html        # Main frontend page
-├── styles.css        # Chatbot UI styling
-├── script.js         # Chatbot frontend logic
-├── server.js         # Express backend server
-├── package.json      # Project dependencies
-├── package-lock.json # Dependency lock file
-├── .env              # Environment variables (API Key, Port)
 
 ⚙️ Setup & Installation
 1. Clone the repository
